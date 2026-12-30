@@ -14,7 +14,7 @@ locals {
 
 module "resource_group" {
   source  = "tedilabs/misc/aws//modules/resource-group"
-  version = "~> 0.13.0"
+  version = "~> 0.14.0"
 
   count = local.resource_group_enabled ? 1 : 0
 
